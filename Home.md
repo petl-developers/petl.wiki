@@ -1,5 +1,5 @@
-Welcome to the ``petl`` wiki. This site is mainly for project developers. For current user documentation please see the project documentation:
+Welcome to the ``petl`` wiki. 
 
-* [petl.readthedocs.org](http://petl.readthedocs.org)
+This site is mainly for project developers. For user documentation please see the main project documentation at [petl.readthedocs.org](http://petl.readthedocs.org).
 
 Wiki pages: [[Developer guide]] | [[Cookbook]]
