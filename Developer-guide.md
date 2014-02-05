@@ -1,7 +1,7 @@
 **How do I contribute to petl?**
 
-[The usual way](https://help.github.com/articles/using-pull-requests): fork the repo, make a pull request. Please make sure you run the test cases before submitting a PR. Please also make sure you include test cases for any new features or functionality you develop.
+[The usual GitHub way](https://help.github.com/articles/using-pull-requests): fork the repo, make a pull request. Please run the unit tests before submitting a PR. Please also include unit tests for any new features or functionality you develop.
 
-**How do I run the test cases?**
+**How do I run the unit tests?**
 
-The test cases are designed to be run using [nose](https://nose.readthedocs.org/en/latest/). If you've installed nose you should be able to just run ``nosetests`` from the repo root directory.
+The unit tests are designed to be run using [nose](https://nose.readthedocs.org/en/latest/). If you've installed nose you should be able to just run ``nosetests`` from the repo root directory.
